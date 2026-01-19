@@ -1,0 +1,4 @@
+python
+pandas
+ydata_profiling
+ipywidgets
